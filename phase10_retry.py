@@ -6,4 +6,5 @@ def charge(*, idempotency_key=None):
 
 
 def retry_payment(retry_key):
+    # Synthetic review: keep retry identity stable.
     return charge(idempotency_key=retry_key)
