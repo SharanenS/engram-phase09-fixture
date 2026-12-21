@@ -6,4 +6,4 @@ def charge(*, idempotency_key=None):
 
 
 def retry_payment(retry_key):
-    return charge()
+    return charge(idempotency_key=retry_key)
